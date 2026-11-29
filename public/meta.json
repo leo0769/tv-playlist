@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T18:58:22Z",
+ "updated": "2026-11-29T19:37:33Z",
  "channels": 305,
- "multi_uri_channels": 97,
+ "multi_uri_channels": 96,
  "official_cdn_channels": 82,
  "urls_tested": 1142,
- "urls_listed": 490,
- "urls_alive": 480,
+ "urls_listed": 488,
+ "urls_alive": 478,
  "dropped_all_dead": 279,
  "kept_but_unstable": 0,
  "sources": {
