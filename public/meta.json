@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T19:43:14Z",
- "channels": 300,
- "multi_uri_channels": 93,
+ "updated": "2026-12-05T21:22:46Z",
+ "channels": 305,
+ "multi_uri_channels": 97,
  "official_cdn_channels": 80,
  "urls_tested": 1139,
- "urls_listed": 471,
- "urls_alive": 461,
- "dropped_all_dead": 283,
+ "urls_listed": 488,
+ "urls_alive": 478,
+ "dropped_all_dead": 278,
  "kept_but_unstable": 0,
  "sources": {
   "https://guovin.github.io/iptv-api/result.m3u": 839,
