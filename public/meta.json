@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-05T21:22:46Z",
- "channels": 305,
- "multi_uri_channels": 97,
- "official_cdn_channels": 80,
- "urls_tested": 1139,
- "urls_listed": 488,
- "urls_alive": 478,
- "dropped_all_dead": 278,
+ "updated": "2026-12-06T18:27:25Z",
+ "channels": 283,
+ "multi_uri_channels": 95,
+ "official_cdn_channels": 75,
+ "urls_tested": 1123,
+ "urls_listed": 468,
+ "urls_alive": 459,
+ "dropped_all_dead": 282,
  "kept_but_unstable": 0,
  "sources": {
   "https://guovin.github.io/iptv-api/result.m3u": 839,
-  "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 312,
+  "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 300,
   "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u": 96,
-  "https://iptv-org.github.io/iptv/countries/cn.m3u": 158
+  "https://iptv-org.github.io/iptv/countries/cn.m3u": 159
  }
 }
